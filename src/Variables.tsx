@@ -12,7 +12,7 @@ work_Experience:"Work Experience",
 
 
     About_me : 'About Me',
-    About_me_Description :"I am a passionate Frontend Developer with nearly 3 years of experience specializing in Angular and TypeScript. I excel at building responsive, user-friendly, and high-performance web applications. With strong skills in component-based architecture, state management, and RESTful API integration, I deliver clean and maintainable code. I enjoy collaborating with cross-functional teams to create seamless user experiences and continuously improve my technical skills to stay up-to-date with the latest frontend technologies. Currently, I am contributing to impactful projects at TATA Consultancy Services and eager to take on new challenges in frontend development.",
+    About_me_Description :"I am a passionate Frontend Developer with 4 years and 3 months of experience specializing in Angular and TypeScript. I excel at building responsive, user-friendly, and high-performance web applications. With strong skills in component-based architecture, state management, and RESTful API integration, I deliver clean and maintainable code. I enjoy collaborating with cross-functional teams to create seamless user experiences and continuously improve my technical skills to stay up-to-date with the latest frontend technologies. Currently, I am contributing to impactful projects at TATA Consultancy Services and eager to take on new challenges in frontend development.",
 
     Contact_Details : 'Contact Deatils',
     Phone_number : 'Phone : ',
@@ -38,6 +38,7 @@ work_Experience:"Work Experience",
         Frontend_3 : "Angular / TypeScript - Scalable, component-driven apps.",
         Frontend_4 : 'Bootstrap - Framework for responsive UIs.',
         Frontend_5 : "Tailwind - Utility-first CSS framework.",
+        Backend: "Java sprinfboot ( basic)",
         Database :"Database",
         Database_1 :"SQL - A domain-specific language used to manage and manipulate relational databases.",
         state_manegment : "State Management",
