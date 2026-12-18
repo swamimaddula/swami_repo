@@ -38,7 +38,7 @@ const location = useLocation();
 
 {React.createElement("marquee",  { style: { } },
   React.createElement("a",{style:{color:"blue", marginRight: "50%"},href: "https://www.linkedin.com/in/swami-maddula-353a20303/", target :"_blank"},  "Click here for more info : Linkedin............"),
-  React.createElement("a",{style:{color:"green"},href: "https://www.linkedin.com/in/swami-maddula-353a20303/", target :"_blank"},  "Click here for more info : Linkedin...........")
+  React.createElement("a",{style:{color:"green"},href: "https://www.linkedin.com/in/venkata-ramana-swami-maddula-353a20303", target :"_blank"},  "Click here for more info : Linkedin...........")
 )}
 {/* {React.createElement(
   "marquee",
