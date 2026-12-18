@@ -12,7 +12,7 @@ work_Experience:"Work Experience",
 
 
     About_me : 'About Me',
-    About_me_Description :"I am a passionate Frontend Developer with 4 years and 3 months of experience specializing in Angular and TypeScript. I excel at building responsive, user-friendly, and high-performance web applications. With strong skills in component-based architecture, state management, and RESTful API integration, I deliver clean and maintainable code. I enjoy collaborating with cross-functional teams to create seamless user experiences and continuously improve my technical skills to stay up-to-date with the latest frontend technologies. Currently, I am contributing to impactful projects at TATA Consultancy Services and eager to take on new challenges in frontend development.",
+    About_me_Description :"I am a passionate Frontend Developer with 4 years and 3 months of experience specializing in Angular and TypeScript. I excel at building responsive, user-friendly, and high-performance web applications. With strong skills in component-based architecture, state management, and RESTful API integration, I deliver clean and maintainable code. I enjoy collaborating with cross-functional teams to create seamless user experiences and continuously improve my technical skills to stay up-to-date with the latest frontend technologies. Currently, I am contributing to impactful projects at Infosys limited eager to take on new challenges in frontend development.",
 
     Contact_Details : 'Contact Deatils',
     Phone_number : 'Phone : ',
