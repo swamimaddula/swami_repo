@@ -44,6 +44,14 @@ function Skills_Cert() {
                                             <li>{All_Variables.skill_cert_array.Frontend_5}</li>               
                                         </ul>
                 </motion.div>
+                <motion.div
+                    whileHover={{ scale: 1.02 }}
+                    whileTap={{ scale: 0.98 }}
+                    className="bg-yellow-300 rounded-xl shadow-lg p-6 w-full"
+                >
+                    <h5 className="font-semibold text-lg mb-4">{All_Variables.skill_cert_array.Backend}</h5>
+                    <p className="text-sm md:text-base">{All_Variables.skill_cert_array.Backend_1}</p>
+                </motion.div>
 
                 <motion.div
                     whileHover={{ scale: 1.02 }}
